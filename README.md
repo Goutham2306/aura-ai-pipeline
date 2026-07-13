@@ -56,6 +56,10 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 
 (one-time fix, cost me an afternoon the first time I hit it)
 
+## Contribution
+
+Updated README as part of my first pull request.
+
 ## Status
 
 Core pipeline works and is tested against real prompts. Next up: swap Gemini for GPT-4o once we have a key, then hand off to Gautham for WebSocket integration.
