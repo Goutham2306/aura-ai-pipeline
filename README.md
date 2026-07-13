@@ -56,9 +56,9 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 
 (one-time fix, cost me an afternoon the first time I hit it)
 
-## Contribution
+## My Contribution
 
-Updated README as part of my first pull request.
+Added a sample contribution section.
 
 ## Status
 
